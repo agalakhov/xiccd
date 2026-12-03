@@ -39,6 +39,9 @@ apt install build-essential libglib2.0-dev libcolord-dev libxrandr-dev git
 
 # For Arch, Manjaro, and derivatives:
 pacman -S base-devel glib2 colord libxrandr git
+
+# For SLES and openSUSE:
+zypper install gcc make autoconf automake glib2-devel libcolord-devel libXrandr-devel git
 ```
 
 ## Installation
